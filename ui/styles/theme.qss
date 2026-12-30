@@ -1,0 +1,250 @@
+QMainWindow {
+    background-color: #f7f7f7;
+}
+
+QLabel#heading {
+    font-size: 28px;
+    font-weight: bold;
+    color: #222831;
+}
+
+QLabel#subtitle {
+    font-size: 14px;
+    color: #929aab;
+}
+
+QLabel#section_title {
+    font-size: 17px;
+    font-weight: bold;
+    color: #222831;
+}
+
+QFrame#upload_frame {
+    background-color: #ffffff;
+    border: 2px dashed #929aab;
+    border-radius: 12px;
+}
+
+QPushButton#primary_button {
+    background-color: #393e46;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 22px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton#primary_button:hover {
+    background-color: #222831;
+}
+
+QPushButton#primary_button:disabled {
+    background-color: #929aab;
+}
+
+QListWidget#file_list {
+    background-color: white;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+
+
+/* Upload area */
+QFrame#upload_frame {
+    background-color: #ffffff;
+    border: 2px dashed #929aab;
+    border-radius: 12px;
+}
+
+QFrame#upload_frame:hover {
+    border-color: #393e46;
+    background-color: #f1f3f5;
+}
+
+/* File list */
+QListWidget#file_list {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    padding: 8px;
+    outline: none;
+}
+
+QListWidget#file_list::item {
+    padding: 12px;
+    border-bottom: 1px solid #eeeeee;
+    color: #222831;
+}
+
+QListWidget#file_list::item:selected {
+    background-color: #e8edf3;
+    color: #222831;
+    border-radius: 5px;
+}
+
+/* File management buttons */
+QPushButton {
+    padding: 9px 15px;
+    border-radius: 5px;
+}
+
+QPushButton:hover {
+    background-color: #eeeeee;
+}
+
+QLabel {
+    color: #222831;
+}
+
+/* Status */
+QLabel#status_label {
+    color: #929aab;
+    font-size: 12px;
+}
+
+
+
+/* Merge button */
+QPushButton#primary_button {
+    background-color: #393e46;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 22px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton#primary_button:hover {
+    background-color: #222831;
+}
+
+QPushButton#primary_button:disabled {
+    background-color: #929aab;
+    color: #eeeeee;
+}
+
+/* Progress dialog */
+QProgressDialog {
+    background-color: #ffffff;
+    color: #222831;
+    padding: 12px;
+}
+
+QProgressBar {
+    border: 1px solid #eeeeee;
+    border-radius: 5px;
+    background-color: #f7f7f7;
+    height: 12px;
+}
+
+QProgressBar::chunk {
+    background-color: #393e46;
+    border-radius: 5px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Phase 4: PDF preview                                                */
+/* ------------------------------------------------------------------ */
+
+QFrame#preview_toolbar {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+}
+
+QPushButton#nav_button,
+QPushButton#zoom_button {
+    background-color: #ffffff;
+    border: 1px solid #d5dbe1;
+    color: #222831;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+QPushButton#nav_button:hover,
+QPushButton#zoom_button:hover {
+    background-color: #f1f3f5;
+    border-color: #929aab;
+}
+
+QPushButton#nav_button:disabled,
+QPushButton#zoom_button:disabled {
+    background-color: #fafafa;
+    border-color: #eeeeee;
+    color: #c2c8d0;
+}
+
+QSpinBox#page_spin {
+    background-color: #ffffff;
+    border: 1px solid #d5dbe1;
+    border-radius: 5px;
+    padding: 5px;
+    color: #222831;
+    font-size: 13px;
+}
+
+QSpinBox#page_spin:disabled {
+    background-color: #fafafa;
+    color: #c2c8d0;
+}
+
+QLabel#page_indicator,
+QLabel#zoom_label {
+    color: #929aab;
+    font-size: 13px;
+}
+
+QListWidget#thumbnail_list {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    padding: 6px;
+    outline: none;
+}
+
+QListWidget#thumbnail_list::item {
+    color: #929aab;
+    padding: 4px;
+    border-radius: 6px;
+}
+
+QListWidget#thumbnail_list::item:selected {
+    background-color: #e8edf3;
+    color: #222831;
+    border: 1px solid #929aab;
+}
+
+QScrollArea#preview_scroll {
+    background-color: #eceff3;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+}
+
+QScrollArea#preview_scroll QWidget#qt_scrollarea_viewport {
+    background-color: #eceff3;
+}
+
+QLabel#preview_page {
+    background-color: transparent;
+}
+
+QLabel#preview_message {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    color: #929aab;
+    font-size: 14px;
+}
+
+QSplitter::handle {
+    background-color: #e2e6eb;
+}
+
+QSplitter::handle:horizontal {
+    width: 2px;
+}

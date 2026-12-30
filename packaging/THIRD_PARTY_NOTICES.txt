@@ -1,0 +1,39 @@
+PDF Merger 1.0.0 - Third-party notices
+========================================
+
+This application is built with the following third-party components. The
+summary below is provided for convenience and is not a substitute for the
+full license texts.
+
+Python 3.13
+    Python Software Foundation License.
+    https://docs.python.org/3/license.html
+
+PySide6 6.12.1 and Qt 6.12.1
+    Dual-licensed under LGPLv3/GPLv3 and a commercial Qt license.
+    Distributing a closed-source application requires a commercial Qt
+    license or compliance with the LGPLv3 relinking and notice obligations.
+    https://www.qt.io/licensing
+
+shiboken6 6.12.1
+    LGPLv3/GPLv3/commercial, matching PySide6.
+    https://www.qt.io/licensing
+
+PyMuPDF 2.2
+    GNU Affero General Public License v3 or a commercial Artifex license.
+    The AGPL text is bundled at:
+    _internal\pymupdf-2.2.dist-info\licenses\GNU_AFFERO_GPL_3.0.txt
+    https://pymupdf.readthedocs.io/en/latest/about.html#license
+
+pypdf 7.3.1
+    BSD 3-Clause License.
+    https://github.com/py-pdf/pypdf/blob/main/LICENSE
+
+psutil 7.2.2
+    BSD 3-Clause License.
+    https://github.com/giampaolo/psutil/blob/master/LICENSE
+
+Before public or commercial distribution, review these licenses with your
+legal or compliance team. In particular, the AGPL terms for PyMuPDF and the
+LGPL terms for Qt/PySide6 may require publishing corresponding source code,
+allowing library replacement, and including the full license texts.
