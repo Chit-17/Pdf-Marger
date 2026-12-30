@@ -1,7 +1,6 @@
 # PDF Merger
 
-A Windows desktop application built with PySide6 for selecting, validating,
-reordering, previewing and merging PDF documents.
+Built a safe Windows PDF Merger desktop app with PySide6, pypdf, and PyMuPDF, preventing overwrites and verifying page counts and integrity on every merge, by implementing background previews, atomic hard-link publishing, pytest suites, and PyInstaller release builds.
 
 ## Features
 
